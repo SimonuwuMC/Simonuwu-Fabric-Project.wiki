@@ -1,0 +1,8 @@
+![2025-01-09_13 09 34](https://github.com/user-attachments/assets/9d7c9438-4e4c-4377-a494-9e0b727ab568)
+![2025-01-09_13 10 06](https://github.com/user-attachments/assets/e016a441-2a24-4a92-9833-35e73fd2a46c)
+![2025-01-09_13 10 32](https://github.com/user-attachments/assets/8dd22bb3-c4fa-4963-9eeb-828f6a74a96f)
+![2025-01-09_13 11 49](https://github.com/user-attachments/assets/7c916b8d-f360-4355-8455-cd33f01dd323)
+![2025-01-09_13 11 50](https://github.com/user-attachments/assets/f2887375-8369-4dae-95fa-3633aaa0e730)
+![2025-01-09_13 11 50_2](https://github.com/user-attachments/assets/09e4f69b-a26c-4ae2-940e-e79645116934)
+![2025-01-09_13 11 50_3](https://github.com/user-attachments/assets/98016736-29cb-4e3e-9424-24e9b68a02fa)
+![2025-01-09_13 11 50_4](https://github.com/user-attachments/assets/43b99aa0-7a6b-46f5-b987-eb0421f51dc4)
