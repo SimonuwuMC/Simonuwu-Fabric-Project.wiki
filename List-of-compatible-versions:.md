@@ -1,1 +1,0 @@
-- **1.21.4** [Modrinth Link](https://modrinth.com/modpack/simonuwu-fabric-project/version/1.0.0-1.21.4)
